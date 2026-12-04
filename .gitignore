@@ -19,7 +19,7 @@ __pycache__/
 
 # Jupyter
 .ipynb_checkpoints/
-.test.ipynb
+test.ipynb
 
 # Entornos virtuales
 .venv/
