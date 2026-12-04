@@ -1,5 +1,27 @@
+# Python cache
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Credenciales
 .env
+.env.*
+!.env.example
+
+# Spotify tokens
 .spotify_token_cache
+.token_cache
+
+# Archivos de datos
 *.csv
 *.xlsx
+
+# Jupyter
+.ipynb_checkpoints/
 .test.ipynb
+
+# Entornos virtuales
+.venv/
+venv/
+env/
