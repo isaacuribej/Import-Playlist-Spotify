@@ -1,0 +1,5 @@
+.env
+.spotify_token_cache
+*.csv
+*.xlsx
+.test.ipynb
